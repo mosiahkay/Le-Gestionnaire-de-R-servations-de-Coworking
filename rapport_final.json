@@ -1,0 +1,13 @@
+{
+    "reservations_confirmees": [
+        "2026-04-20 08:00:00 - Membre: Lee - Action: RESERVATION",
+        "2026-04-20 09:00:00 - Membre: Alice - Action: RESERVATION",
+        "2026-04-20 10:00:00 - Membre: Bob - Action: RESERVATION",
+        "2026-04-22 09:00:00 - Membre: Bob - Action: RESERVATION",
+        "2026-04-23 09:00:00 - Membre: Bob - Action: RESERVATION"
+    ],
+    "membres_sous_surveillance": [
+        "Bob",
+        "Alice"
+    ]
+}
